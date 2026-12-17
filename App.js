@@ -14,7 +14,7 @@ const SAMPLE_MARKERS = [
   { id: "m10", brand: "Copic", code: "E33", name: "Sand", type: "Alcohol", hex: "#DDB892", status: "Full" }
 ];
 
-let markers = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null") || [...SAMPLE_MARKERS];
+et markers = JSON.parse(localStorage.getItem(STORAGE_KEY) || "null") || [...SAMPLE_MARKERS];
 let savedPalettes = JSON.parse(localStorage.getItem(PALETTES_KEY) || "[]");
 let currentPalette = [];
 
